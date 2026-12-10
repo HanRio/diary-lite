@@ -1,0 +1,14 @@
+name = "diary-lite"
+main = "src/worker.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+TELEGRAM_API_BASE = "https://api.telegram.org"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "diary-lite"
+# no database_id: Cloudflare creates the database on first deploy
+
+[triggers]
+crons = ["0 1-12 * * *"]
